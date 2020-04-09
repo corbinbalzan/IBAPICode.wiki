@@ -1,5 +1,5 @@
-Welcome to the IBAPICode wiki!
+Welcome to my repository!
 
-Let me know what you think!
+I will update here with the upcoming steps of the project as soon as they're ready to be released
 
 - Corbin 
